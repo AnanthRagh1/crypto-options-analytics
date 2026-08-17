@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+options_app.db
+*.db
+
+# frontend has its own .gitignore
+frontend/node_modules/
+frontend/.next/
+
+# Generated Plotly output (4.9MB, regenerable via plot_trajectory.py)
+trajectory_graph.html
